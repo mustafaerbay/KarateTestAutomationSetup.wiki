@@ -23,3 +23,9 @@ Welcome to the KarateTestAutomationSetup wiki!
 
 ![folderStructure](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/folderStructure.PNG)
 
+5. After that go to myproject directory and run test.
+
+`mvn test`
+
+![mvnTest](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/mvnTest.PNG)
+
