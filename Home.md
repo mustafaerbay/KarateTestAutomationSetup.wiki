@@ -15,3 +15,11 @@ Welcome to the KarateTestAutomationSetup wiki!
 
 ![javaVersion](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/javaVersion.PNG)
 
+
+4. Run below script to generate folder structure by maven
+
+`mvn archetype:generate "-DarchetypeGroupId=com.intuit.karate" "-DarchetypeArtifactId=karate-archetype" "-DarchetypeVersion=0.9.6" "-DgroupId=com.mycompany" "-DartifactId=myproject" "-Dversion=0.1"
+`
+
+![folderStructure](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/folderStructure.PNG)
+
