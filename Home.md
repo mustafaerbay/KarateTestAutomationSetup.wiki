@@ -29,3 +29,9 @@ Welcome to the KarateTestAutomationSetup wiki!
 
 ![mvnTest](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/mvnTest.PNG)
 
+
+6. Summary Test results
+![karate-summary](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/karate-summary.PNG)
+
+7. users Feature test result
+![usersFeature](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/usersFeature.PNG)
