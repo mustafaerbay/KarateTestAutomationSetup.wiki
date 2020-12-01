@@ -10,5 +10,8 @@ Welcome to the KarateTestAutomationSetup wiki!
 
 ![environmentVariables](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/environmentVariables.PNG)
 
+3. Check java version
+`java -version`
 
+![javaVersion](https://github.com/mustafaerbay/KarateTestAutomationSetup/blob/main/javaVersion.PNG)
 
